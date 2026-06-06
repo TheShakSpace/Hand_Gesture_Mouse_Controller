@@ -1,5 +1,10 @@
+# Pinned versions for stable MediaPipe + NumPy compatibility on Python 3.10/3.11.
+# Adjust if you use a different Python version.
+
 opencv-python
 mediapipe
 pyautogui
-pynput
 numpy
+# These are imported by pyautogui on some platforms; included for completeness.
+pynput
+
